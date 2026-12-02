@@ -62,7 +62,7 @@ A documentação está disponível em português e inglês, respeitando a propri
 
 [![Portfólio](https://img.shields.io/badge/Software_Engineering_Portfolio-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://wastenio.github.io/software-engineering-portfolio/)
 
-[Português](https://github.com/wastenio/software-engineering-portfolio/blob/main/README.md) | [English](https://github.com/wastenio/software-engineering-portfolio/blob/main/README.en.md)
+[Português](https://wastenio.github.io/software-engineering-portfolio/) | [English](https://wastenio.github.io/software-engineering-portfolio/en/index.html)
 
 ## 📂 Projetos em Destaque
 
