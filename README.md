@@ -60,7 +60,7 @@ Meu portfólio reúne projetos independentes, aplicações Full Stack e estudos 
 
 A documentação está disponível em português e inglês, respeitando a propriedade intelectual e a confidencialidade de cada projeto.
 
-[![Portfólio](https://img.shields.io/badge/Software_Engineering_Portfolio-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wastenio/software-engineering-portfolio)
+[![Portfólio](https://img.shields.io/badge/Software_Engineering_Portfolio-2563EB?style=for-the-badge&logo=github&logoColor=white)]([https://github.com/wastenio/software-engineering-portfolio](https://wastenio.github.io/software-engineering-portfolio/))
 
 [Português](https://github.com/wastenio/software-engineering-portfolio/blob/main/README.md) | [English](https://github.com/wastenio/software-engineering-portfolio/blob/main/README.en.md)
 
